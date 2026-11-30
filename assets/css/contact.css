@@ -7,7 +7,7 @@ body{
 }
 
 p{
-    font-size: 24px;
+    font-size: 1rem;
 }
 
 h1 {
@@ -85,18 +85,37 @@ a:hover {
     text-align: center;
     font-size: 24px;
     margin-bottom: 2rem;
+
+}
+
+.goosInformation img{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-bottom: 1rem;
 }
 
 
 
 
 
-
-
 .contact-section {
+    border-top: 3px solid #111827;
+    border-top-width: 150%;
+    margin: 0 auto;
+
     margin-top: 2rem;
     padding-top: 2rem;
-    border-top: 1px solid #e5e7eb;
+}
+
+.contact-section p{
+    text-align: center;
+}
+
+.contact-section img{
+    display: block;
+    margin: 0 auto;
+    max-width: 90px;
 }
 
 .contact-form {
@@ -154,3 +173,194 @@ a:hover {
 .contact-form .inputField label {
     color: #111827;
 }
+
+
+/* Contactformulier */
+.contact-section {
+    width: min(calc(100% - 32px), 444px);
+    margin: 0 auto;
+    padding: 14px 0 48px;
+    color: #151515;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-section h2 {
+    margin: 0 0 22px;
+    color: #111111;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.contact-column,
+.checkbox-column,
+.verstuur-row {
+    width: 100%;
+}
+
+.inputField {
+    width: 100%;
+}
+
+.inputField input,
+.inputField textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    border: 1px solid #606060;
+    border-radius: 0;
+    background: #e9e8e5;
+    color: #171717;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.4;
+    outline: none;
+    transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.inputField input {
+    height: 35px;
+    padding: 7px 10px;
+}
+
+.inputField textarea {
+    height: 35px;
+    min-height: 35px;
+    padding: 7px 10px;
+    resize: none;
+}
+
+.inputField input::placeholder,
+.inputField textarea::placeholder {
+    color: #777777;
+    opacity: 1;
+}
+
+.inputField input:hover,
+.inputField textarea:hover {
+    background: #efeeeb;
+}
+
+.inputField input:focus,
+.inputField textarea:focus {
+    border-color: #1d1d1d;
+    background: #f4f3ef;
+    box-shadow: 0 0 0 3px rgba(67, 178, 116, 0.2);
+}
+
+.checkbox-column {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 1.35;
+}
+
+.checkbox-column input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    flex: 0 0 auto;
+    margin: 0;
+    accent-color: #43b274;
+}
+
+.checkbox-column label {
+    cursor: pointer;
+}
+
+.verstuur-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+#verstuur-button {
+    min-width: 115px;
+    padding: 9px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: #43b274;
+    color: #0d2116;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    line-height: 1.2;
+    transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+#verstuur-button:hover {
+    background: #359b62;
+    box-shadow: 0 6px 14px rgba(32, 112, 68, 0.2);
+    transform: translateY(-1px);
+}
+
+#verstuur-button:focus-visible {
+    outline: 3px solid rgba(67, 178, 116, 0.35);
+    outline-offset: 3px;
+}
+
+#verstuur-button:active {
+    transform: translateY(0);
+}
+
+.pop-up {
+    width: min(100%, 640px);
+    box-sizing: border-box;
+    margin: 0 auto 24px;
+    padding: 14px 18px;
+    border: 1px solid transparent;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.pop-up p {
+    margin: 0;
+}
+
+.pop-up--success {
+    border-color: #8bcaa5;
+    background: #e8f5ed;
+    color: #174c2d;
+}
+
+.pop-up--error {
+    border-color: #d8958d;
+    background: #faecea;
+    color: #7d241b;
+}
+
+@media (max-width: 440px) {
+    .contact-section {
+        width: min(calc(100% - 32px), 444px);
+    }
+
+    .contact-row {
+        grid-template-columns: 1fr;
+    }
+
+    .inputField input,
+    .inputField textarea {
+        font-size: 0.95rem;
+    }
+
+    #verstuur-button {
+        width: auto;
+        max-width: none;
+    }
+}
+
