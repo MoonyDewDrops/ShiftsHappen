@@ -45,6 +45,7 @@
     <section class="goosInformation">
         <p>Vaak aan onze zijde: Golden Retriever Goos — de dagelijkse reminder dat onvoorwaardelijke liefde het beste gedrag uitlokt. En Shit really happens ;)</p>
         <img src="assets/img/fotos/img_6208aeb8ab1ed671.png" alt="Image">
+        <p>Nieuwsgierig geworden?</p>
     </section>
 
     <section class="contact-section">
@@ -53,28 +54,28 @@
             <div class="contact-row">
                 <div class="inputField">
                     <input type="text" name="naam" id="contact-naam" required placeholder="Naam (verplicht)"
-                        value="naam">
+                        label="Naam (verplicht)">
                 </div>
 
                 <div class="inputField">
                     <input type="text" name="organisatie" id="contact-organisatie" placeholder="Organisatie"
-                        value="organisatie">
+                        label="Organisatie">
                 </div>
 
                 <div class="inputField">
                     <input type="email" name="email" id="contact-email" required placeholder="E-mailadres (verplicht)"
-                        value="email">
+                        label="E-mailadres (verplicht)">
                 </div>
 
                 <div class="inputField">
                     <input type="tel" name="telefoonnummer" id="contact-telefoonnummer" placeholder="Telefoonnummer"
-                        value="telefoonnummer">
+                        label="Telefoonnummer">
                 </div>
             </div>
 
             <div class="contact-column">
                 <div class="inputField">
-                    <textarea name="bericht" id="contact-bericht" rows="5" placeholder="Bericht/vraag (verplicht)" required>bericht</textarea>
+                    <textarea name="bericht" id="contact-bericht" rows="5" placeholder="Bericht/vraag (verplicht)" label="Bericht/vraag (verplicht)" required></textarea>
                 </div>
             </div>
 
@@ -87,6 +88,10 @@
                 <input type="hidden" name="contact_submit" value="1">
                 <button id="verstuur-button" type="submit">Verstuur bericht</button>
             </div>
+
+            <p>📧 marieke@shiftshappen.eu<br>Weteringlaan 1, Zeist</p>
+            <img src="assets/img/fotos/contactImgMsg.png" alt="Contact Image">
+
         </form>
     </section>
 
