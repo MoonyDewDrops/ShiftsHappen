@@ -9,7 +9,7 @@
                 <a href="aanbod.php">Aanbod</a>
                 <a href="portfolio.php">Portfolio</a>
                 <a href="contact.php">Contact</a>
-                <span>Webshop</span>
+                <a href="cms.php">Admin</a>
             </nav>
         </div>
     </div>
