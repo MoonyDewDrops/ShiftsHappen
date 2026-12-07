@@ -1,0 +1,227 @@
+.cms-workspace {
+    min-height: calc(100vh - 130px);
+    background: #f5f6f8;
+}
+
+.page-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.cms-layout {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    min-height: calc(100vh - 130px);
+}
+
+.page-sidebar {
+    padding: 26px 16px;
+    background: #fff;
+    border-right: 1px solid #e1e4e8;
+}
+
+.sidebar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.sidebar-heading h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.add-page,
+.save-button {
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 5px;
+    background: #4caf76;
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.page-choice {
+    display: flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 11px;
+    border-radius: 5px;
+    color: #3b414a;
+    cursor: pointer;
+}
+
+.page-choice:hover {
+    background: #f4f6f5;
+}
+
+.page-choice small {
+    color: #89909a;
+}
+
+.sidebar-section-title {
+    padding-top: 20px;
+    margin: 22px 0 8px;
+    border-top: 1px solid #e8eaed;
+    font-size: 15px;
+}
+
+#page-home:checked ~ .cms-layout .page-choice[for="page-home"],
+#page-about:checked ~ .cms-layout .page-choice[for="page-about"],
+#page-contact:checked ~ .cms-layout .page-choice[for="page-contact"],
+#include-header:checked ~ .cms-layout .page-choice[for="include-header"],
+#include-footer:checked ~ .cms-layout .page-choice[for="include-footer"] {
+    background: #eaf5ee;
+    color: #287749;
+}
+
+.page-editor {
+    width: 100%;
+    max-width: 900px;
+    padding: 32px;
+    margin: 0 auto;
+}
+
+.editor-panel {
+    display: none;
+    padding: 24px;
+    border: 1px solid #e1e4e8;
+    border-radius: 7px;
+    background: #fff;
+}
+
+#page-home:checked ~ .cms-layout .editor-home,
+#page-about:checked ~ .cms-layout .editor-about,
+#page-contact:checked ~ .cms-layout .editor-contact,
+#include-header:checked ~ .cms-layout .editor-header,
+#include-footer:checked ~ .cms-layout .editor-footer {
+    display: block;
+}
+
+.editor-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e8eaed;
+}
+
+.editor-heading h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.editor-heading p {
+    margin: 6px 0 0;
+    color: #737b85;
+    font-size: 14px;
+}
+
+.page-status {
+    padding: 6px 9px;
+    border-radius: 20px;
+    background: #eaf5ee;
+    color: #287749;
+    font-size: 12px;
+}
+
+.field-label {
+    display: block;
+    margin: 17px 0 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.text-field {
+    display: block;
+    width: 100%;
+    padding: 10px 11px;
+    border: 1px solid #d5d9de;
+    border-radius: 5px;
+    background: #fff;
+    color: #303741;
+    font: inherit;
+    font-size: 14px;
+}
+
+.content-field {
+    min-height: 190px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.content-blocks-title {
+    margin: 24px 0 12px;
+    font-size: 17px;
+}
+
+.content-block {
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+}
+
+.content-block h4 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.content-block .content-field {
+    min-height: 100px;
+}
+
+.field-note {
+    margin: 6px 0 0;
+    color: #777f89;
+    font-size: 12px;
+}
+
+.editor-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.frontend-note {
+    margin: 14px 0 0;
+    color: #777f89;
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    .cms-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .page-sidebar {
+        padding: 18px;
+        border-right: 0;
+        border-bottom: 1px solid #e1e4e8;
+    }
+
+    .sidebar-heading {
+        justify-content: flex-start;
+    }
+
+    .page-choice {
+        display: inline-flex;
+        gap: 8px;
+        margin-right: 5px;
+    }
+
+    .page-editor {
+        padding: 18px;
+    }
+}
