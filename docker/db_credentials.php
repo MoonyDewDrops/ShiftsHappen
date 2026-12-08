@@ -1,5 +1,6 @@
 <?php
-$dbhost = 'db';
-$dbusername = 'shiftshappen';
-$dbpassword = 'shiftshappen';
+
+$dbhost = 'mysql_db';
+$dbusername = 'root';
+$dbpassword = 'root';
 $dbname = 'shiftshappen';
