@@ -43,9 +43,11 @@
         </div>
     </section>
     <section class="goosInformation">
-        <p>Vaak aan onze zijde: Golden Retriever Goos — de dagelijkse reminder dat onvoorwaardelijke liefde het beste gedrag uitlokt. En Shit really happens ;)</p>
-        <img src="assets/img/fotos/img_6208aeb8ab1ed671.png" alt="Image">
-        <p>Nieuwsgierig geworden?</p>
+        <div id="nieuwsgierig">
+            <p>Vaak aan onze zijde: Golden Retriever Goos — de dagelijkse reminder dat onvoorwaardelijke liefde het beste gedrag uitlokt. En Shit really happens ;)</p>
+            <img src="assets/img/fotos/img_6208aeb8ab1ed671.png" alt="Image">
+            <p>Nieuwsgierig geworden?</p>
+        </div>
     </section>
 
     <section class="contact-section">
