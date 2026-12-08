@@ -7,7 +7,7 @@ body{
 }
 
 p{
-    font-size: 1rem;
+    font-size: 20px;
 }
 
 h1 {
@@ -23,7 +23,6 @@ a:hover {
     color: #4CAF76;
     text-decoration: none;
 }
-
 
 .contactTitel{  
     text-align: center;

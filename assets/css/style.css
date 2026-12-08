@@ -189,11 +189,21 @@ hr{
   width: 60%;
   display: flex;
   justify-content: center;
+  display: flex;
+  flex-direction: column;
 }
 
 .box-column2 {
   float: left;
   width: 40%;
+}
+
+.box-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem; 
 }
 
 .box-row:after {
@@ -253,6 +263,28 @@ hr{
     display: block;
     width: 475px;
     height: auto;
+}
+
+@media (max-width: 1100px){
+    .intro-column img {
+        width: 350px;
+    }
+}
+
+@media (max-width: 900px) {
+    .intro-row {
+        flex-direction: column;
+    }
+
+    .intro-column {
+        margin-top: 1rem;
+        width: 100%;
+        flex: 0 0 auto;
+    }
+
+    .intro-divider {
+        display: none;
+    }
 }
 
 .intro-image-column {

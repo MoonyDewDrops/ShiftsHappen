@@ -1,14 +1,13 @@
 body{
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    background: #F5F2E8;
-    color: #000000;
-    align-items: center;
-    align-content: center;
-    align-content: center;
+    background-color: #F5F2E8;
+    color: #111827;
+    margin: 0;
+    padding: 0;
 }
 
 p{
-    font-size: 24px;
+    font-size: 20px;
 }
 
 h1 {
@@ -17,6 +16,11 @@ h1 {
 
 a {
     color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #4CAF76;
     text-decoration: none;
 }
 
@@ -38,10 +42,10 @@ a {
 .motivatie{
     text-align: center;
     font-size: 1.2rem;
-    margin-bottom: 2rem;
     display: flex;
     justify-content: center;    
     padding: 2rem;  
+    height: 50%;
     margin: 0 auto 0.5rem auto;
 }
 
@@ -50,16 +54,41 @@ a {
     padding : 2rem;
 }
 
-.motivatie_column2 img{
+#middlePort {
     text-align: center;
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
     display: flex;
     justify-content: center;  
-    padding: 2rem;  
     margin: 0 auto 0.5rem auto;
-    width: 90%;
-    height: auto;
+    width: auto;
+    height: 100%;
+}
+
+#middlePortHorizontal {
+    display: none;
+}
+
+@media (max-width: 850px) {
+    .motivatie{
+        flex-direction: column;
+    }
+
+    .motivatie_column1, .motivatie_column3{
+        width: 100%;
+        padding : 0;
+    }
+
+    #middlePortHorizontal {
+        display: block;
+        text-align: center;
+        justify-content: center;  
+        margin: 0 auto 0.5rem auto;
+        width: 100%;
+        height: auto;
+
+    }
+    #middlePort {
+        display: none;
+    }
 }
 
 .funfact_yellow{
@@ -89,4 +118,18 @@ a {
     align-items: center;
     width: 100%;
     margin: 30px auto 50px;
+}
+
+@media (max-width: 900px){
+    .image img{
+        width: 600px;
+        height: auto;
+    }
+}
+
+@media (max-width: 650px){
+    .image img{
+        width: 300px;
+        height: auto;
+    }
 }
