@@ -1,0 +1,117 @@
+/* Vooraf ontworpen componenten voor de publieke website.
+   Wordt geladen door pagina.php, naast assets/css/style.css van de site. */
+
+.cmsb-page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.cmsb-page > * { width: 100%; }
+.cmsb-c { min-width: 0; }
+
+/* Titels en tekst */
+.cmsb-title h1, .cmsb-title h2, .cmsb-title h3,
+.cmsb-text h2, .cmsb-text h3, .cmsb-text h4 { margin: 0; font-size: inherit; font-weight: inherit; }
+.cmsb-title--h1 { font-size: 36px; }
+.cmsb-title--h2 { font-size: 30px; }
+.cmsb-title--h3 { font-size: 24px; }
+.cmsb-text--p { font-size: 20px; }
+.cmsb-text--h2 { font-size: 30px; font-weight: 700; }
+.cmsb-text--h3 { font-size: 24px; font-weight: 700; }
+.cmsb-text--h4 { font-size: 20px; font-weight: 700; }
+.cmsb-text p { margin: 0 0 1em; }
+.cmsb-text p:last-child { margin-bottom: 0; }
+.cmsb-text a, .cmsb-box a { color: #287749; text-decoration: underline; }
+
+/* Afbeeldingen */
+.cmsb-image { display: flex; margin: 0; }
+.cmsb-image img { display: block; max-width: 100%; height: auto; }
+.cmsb-justify-left { justify-content: flex-start; }
+.cmsb-justify-center { justify-content: center; }
+.cmsb-justify-right { justify-content: flex-end; }
+
+/* Gekleurde blokken (geel blok + fun fact) */
+.cmsb-box { padding: 40px; border-radius: 15px; font-size: 20px; }
+.cmsb-box--yellow { background: #ffde59; }
+.cmsb-box--red { background: #f06b4f; }
+.cmsb-box--green { background: #4caf76; color: #fff; }
+.cmsb-box--cream { background: #fff; }
+.cmsb-box__title { margin-bottom: 0.4em; font-size: 25px; font-weight: 700; }
+.cmsb-box__text p { margin: 0 0 1em; }
+.cmsb-box__text p:last-child { margin-bottom: 0; }
+
+/* Knoppen */
+.cmsb-button-wrap { display: flex; }
+.cmsb-button {
+    display: inline-block; padding: 18px 32px; border-radius: 40px;
+    font-size: 23px; font-weight: 700; text-decoration: none;
+}
+.cmsb-button--green { background: #4caf76; color: #fff; }
+.cmsb-button--white { background: #fff; color: #000; }
+.cmsb-button--yellow { background: #ffde59; color: #111827; }
+.cmsb-button:hover { filter: brightness(0.94); }
+
+/* Dividers */
+.cmsb-hr { width: 100%; margin: 0; border: 0; border-top: 3px solid #111827; }
+.cmsb-decor-img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.cmsb-vline { width: 3px; min-height: 80px; align-self: stretch; margin: 0 auto; }
+.cmsb-vdecor {
+    width: 6px; min-height: 80px; align-self: stretch; margin: 0 auto; border-radius: 3px;
+    background: repeating-linear-gradient(to bottom, #4caf76 0 20px, #ffde59 20px 40px, #f06b4f 40px 60px);
+}
+
+/* Groepen */
+.cmsb-group { display: flex; gap: 1.5rem; }
+.cmsb-group--vertical { flex-direction: column; }
+.cmsb-group--horizontal { flex-direction: row; align-items: stretch; }
+.cmsb-group--horizontal .cmsb-group__cell { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: center; }
+.cmsb-group--horizontal .cmsb-group__cell > .cmsb-c { width: 100%; }
+.cmsb-group__divider { display: flex; justify-content: center; align-items: stretch; flex: 0 0 auto; }
+.cmsb-group--vertical .cmsb-group__divider { width: 100%; }
+
+@media (max-width: 700px) {
+    .cmsb-group--horizontal { flex-direction: column; }
+    .cmsb-group--horizontal .cmsb-group__divider { width: 100%; }
+    .cmsb-group--horizontal .cmsb-vline { width: 100%; height: 3px; min-height: 0; }
+    .cmsb-group--horizontal .cmsb-vdecor { width: 100%; height: 6px; min-height: 0;
+        background: repeating-linear-gradient(to right, #4caf76 0 20px, #ffde59 20px 40px, #f06b4f 40px 60px); }
+    .cmsb-box { padding: 24px; }
+}
+
+/* Contactformulier */
+.cmsb-contact { width: min(100%, 460px); margin: 0 auto; color: #151515; }
+.cmsb-contact h2 { margin: 0 0 18px; font-size: 22px; text-align: center; }
+.cmsb-contact__intro { margin: 0 0 18px; text-align: center; }
+.cmsb-form { display: flex; flex-direction: column; gap: 16px; }
+.cmsb-form__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.cmsb-form input[type="text"], .cmsb-form input[type="email"], .cmsb-form input[type="tel"], .cmsb-form textarea {
+    display: block; width: 100%; padding: 8px 10px;
+    border: 1px solid #606060; border-radius: 0; background: #e9e8e5; color: #171717;
+    font: inherit; font-size: 1rem; line-height: 1.4; outline: none;
+    transition: border-color 160ms ease, background-color 160ms ease, box-shadow 160ms ease;
+}
+.cmsb-form textarea { min-height: 8rem; resize: vertical; }
+.cmsb-form input::placeholder, .cmsb-form textarea::placeholder { color: #777; opacity: 1; }
+.cmsb-form input:hover, .cmsb-form textarea:hover { background: #efeeeb; }
+.cmsb-form input:focus, .cmsb-form textarea:focus { border-color: #1d1d1d; background: #f4f3ef; box-shadow: 0 0 0 3px rgba(67, 178, 116, 0.2); }
+.cmsb-form__check { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.cmsb-form__check input { width: 15px; height: 15px; margin: 0; accent-color: #43b274; }
+.cmsb-form__submit { display: flex; justify-content: center; }
+.cmsb-form__submit button {
+    min-width: 115px; padding: 9px 20px; border: 0; border-radius: 8px; background: #43b274; color: #0d2116;
+    font: inherit; font-weight: 700; cursor: pointer;
+    transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+.cmsb-form__submit button:hover { background: #359b62; box-shadow: 0 6px 14px rgba(32, 112, 68, 0.2); transform: translateY(-1px); }
+.cmsb-form__submit button:focus-visible { outline: 3px solid rgba(67, 178, 116, 0.35); outline-offset: 3px; }
+.cmsb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.cmsb-popup { margin: 0 0 18px; padding: 14px 18px; border: 1px solid transparent; text-align: center; }
+.cmsb-popup p { margin: 0 0 0.4em; font-size: 0.95rem; }
+.cmsb-popup p:last-child { margin-bottom: 0; }
+.cmsb-popup--success { border-color: #8bcaa5; background: #e8f5ed; color: #174c2d; }
+.cmsb-popup--error { border-color: #d8958d; background: #faecea; color: #7d241b; }
+@media (max-width: 440px) { .cmsb-form__row { grid-template-columns: 1fr; } }

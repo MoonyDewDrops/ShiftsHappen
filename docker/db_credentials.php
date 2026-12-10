@@ -3,4 +3,4 @@
 $dbhost = 'mysql_db';
 $dbusername = 'root';
 $dbpassword = 'root';
-$dbname = 'shiftshappen';
+$dbname = 'shiftshappenTest';
