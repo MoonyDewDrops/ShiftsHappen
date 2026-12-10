@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/contact.css">
     <title>Contact</title>
 </head>
@@ -43,9 +43,11 @@
         </div>
     </section>
     <section class="goosInformation">
-        <p>Vaak aan onze zijde: Golden Retriever Goos — de dagelijkse reminder dat onvoorwaardelijke liefde het beste gedrag uitlokt. En Shit really happens ;)</p>
-        <img src="assets/img/fotos/img_6208aeb8ab1ed671.png" alt="Image">
-        <p>Nieuwsgierig geworden?</p>
+        <div id="nieuwsgierig">
+            <p>Vaak aan onze zijde: Golden Retriever Goos — de dagelijkse reminder dat onvoorwaardelijke liefde het beste gedrag uitlokt. En Shit really happens ;)</p>
+            <img src="assets/img/fotos/img_6208aeb8ab1ed671.png" alt="Image">
+            <p>Nieuwsgierig geworden?</p>
+        </div>
     </section>
 
     <section class="contact-section">

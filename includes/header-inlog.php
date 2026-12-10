@@ -1,7 +1,7 @@
 <header>
     <div class="header-row">
         <div class="header-column">
-            <img src="images/ShiftHappens-logo.png" id="header-logo">
+            <img src="assets/img/fotos/ShiftHappens-logo.png" id="header-logo">
         </div>
         <div class="header-column">
             <nav class="site-navigation" aria-label="Hoofdnavigatie">

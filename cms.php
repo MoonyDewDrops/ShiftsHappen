@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pagina's beheren | ShiftsHappen</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/cms.css">
 </head>
 <body>
@@ -13,6 +13,7 @@
     <div class="cms-workspace">
         <input class="page-toggle" type="radio" name="active-page" id="page-home" checked>
         <input class="page-toggle" type="radio" name="active-page" id="page-about">
+        <input class="page-toggle" type="radio" name="active-page" id="page-portfolio">
         <input class="page-toggle" type="radio" name="active-page" id="page-contact">
         <input class="page-toggle" type="radio" name="active-page" id="include-header">
         <input class="page-toggle" type="radio" name="active-page" id="include-footer">
@@ -27,7 +28,10 @@
                     <span>Home</span><small>/</small>
                 </label>
                 <label class="page-choice" for="page-about">
-                    <span>Over ons</span><small>/over-ons</small>
+                    <span>Aanbod</span><small>/aanbod</small>
+                </label>
+                <label class="page-choice" for="page-portfolio">
+                    <span>Portfolio</span><small>/portfolio</small>
                 </label>
                 <label class="page-choice" for="page-contact">
                     <span>Contact</span><small>/contact</small>
@@ -78,7 +82,7 @@
 
                 <section class="editor-panel editor-about">
                     <div class="editor-heading">
-                        <div><h2>Over ons</h2><p>Bewerk de inhoud van deze pagina.</p></div>
+                        <div><h2>Aanbod</h2><p>Bewerk de inhoud van deze pagina.</p></div>
                         <span class="page-status">Gepubliceerd</span>
                     </div>
                     <label class="field-label" for="about-title">Paginatitel</label>
@@ -106,6 +110,22 @@
                     <textarea class="text-field content-field" id="contact-content" rows="10">Heb je een vraag? Vul het formulier hieronder in.</textarea>
                     <label class="field-label" for="contact-image">Afbeelding</label>
                     <input class="text-field image-field" id="contact-image" type="file" accept="image/*">
+                    <p class="field-note">Geen afbeelding gekoppeld in de SQL-startdata.</p>
+                    <div class="editor-actions"><button type="button" class="save-button">Opslaan</button></div>
+                </section>
+                <section class="editor-panel editor-portfolio">
+                    <div class="editor-heading">
+                        <div><h2>Portfolio</h2><p>Bewerk de inhoud van deze pagina.</p></div>
+                        <span class="page-status">Gepubliceerd</span>
+                    </div>
+                    <label class="field-label" for="portfolio-title">Paginatitel</label>
+                    <input class="text-field" id="portfolio-title" type="text" value="Portfolio">
+                    <label class="field-label" for="portfolio-slug">Pagina-adres</label>
+                    <input class="text-field" id="portfolio-slug" type="text" value="/portfolio">
+                    <label class="field-label" for="portfolio-content">Tekst</label>
+                    <textarea class="text-field content-field" id="portfolio-content" rows="10">Hier kun je een overzicht van eerdere projecten tonen.</textarea>
+                    <label class="field-label" for="portfolio-image">Afbeelding</label>
+                    <input class="text-field image-field" id="portfolio-image" type="file" accept="image/*">
                     <p class="field-note">Geen afbeelding gekoppeld in de SQL-startdata.</p>
                     <div class="editor-actions"><button type="button" class="save-button">Opslaan</button></div>
                 </section>

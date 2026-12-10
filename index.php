@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     
@@ -30,9 +30,11 @@
                     <div class="box-title">
                         Wist je dat-
                     </div>
-                    Kennis alleen zelden genoeg is om gedrag te veranderen?
-                    We weten al decennia dat roken ongezond is, dat vlees de planeet belast en dat bewegen goed voor ons is. Toch doen we het niet altijd. 
-                    Gedrag zit bijvoorbeeld in impulsen, in gewoonten, sociale normen en wordt ook bepaald door de omgeving.
+                    <div class="box-text">
+                        Kennis alleen zelden genoeg is om gedrag te veranderen?
+                        We weten al decennia dat roken ongezond is, dat vlees de planeet belast en dat bewegen goed voor ons is. Toch doen we het niet altijd. 
+                        Gedrag zit bijvoorbeeld in impulsen, in gewoonten, sociale normen en wordt ook bepaald door de omgeving.
+                    </div>
                 </div>
                 <div class="box-column2">
                     <img src="assets\img\fotos\img_2b5295bd5d6d518f.png" style="width: 200px">

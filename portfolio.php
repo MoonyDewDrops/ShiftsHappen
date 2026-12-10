@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="assets/css/portfolio.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <title>Portfolio</title>
 </head>
 
@@ -20,13 +20,14 @@
             <div class="motivatie_column1">
                 <p><strong>Van bewustwording naar eigenaarschap</strong></p>
                 <p>Op basis van praktijkonderzoek en kennissessies een interventie ontwikkeld voor leidingevenden bij een grote overheidsorganisatie. Hierbij concreet handelingsperspectief aangedragen voor hun voorbeeldrol, de rol van aanjager van duurzame verandering.</p>
-                <br><br><br>
+                <br>
                 <p><strong>Waardegedreven gesprekken voor energiecoaches</strong></p>
                 <p>Energiecoaches helpen huishoudens hun energieverbruik te verlagen — maar gedragsverandering vraagt meer dan goede tips. Voor deze coaches werd een praktische workshopchtend
                     ontwikkeld met bewezen gedragstechnieken: van motiverende gespreksvoering tot het slim inzetten van culturele en sociale factoren. Zodat elke deur die opengaat ook echt iets in beweging zet.</p>
             </div>
             <div class="motivatie_column2">
-                <img src="assets/img/fotos/middlePort.png" alt="Middle Port">
+                <img src="assets/img/fotos/middlePort.png" alt="Middle Port" id="middlePort">
+                <img src="assets/img/fotos/middlePortHorizontal.png" alt="Middle Port Horizontal" id="middlePortHorizontal">
             </div>
             <div class="motivatie_column3">
                 <p><strong>Themaweek</strong></p>
